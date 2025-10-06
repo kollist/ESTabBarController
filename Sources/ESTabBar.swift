@@ -195,6 +195,10 @@ internal extension ESTabBar /* Layout */ {
             } .sorted { (subview1, subview2) -> Bool in
                 return subview1.frame.origin.x < subview2.frame.origin.x
         }
+
+        if tabBarButtons.isEmpty {
+            return 
+        }
         
         if isCustomizing {
             for (idx, _) in tabBarItems.enumerated() {
